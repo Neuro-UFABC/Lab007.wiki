@@ -12,4 +12,4 @@
 ## Mecânica
 
 ## Aquisição e controle
-[[Inventário e receitas|Aquisição]]
+[[Inventário e receitas|Aquisição e Controle]]
