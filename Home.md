@@ -10,7 +10,7 @@
 ## Eletrônica
 [[Inventário e receitas|Eletrônica]]
 ## Mecânica
-[[Inventário e receitas|Mecanica]]
+[[Inventário e receitas|Mecânica]]
 
 
 ## Aquisição e controle
