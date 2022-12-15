@@ -24,6 +24,7 @@
 - Osciloscópio analógico (2x)
 - Gerador de funções [Tektronix AFG320](https://w140.com/tekwiki/wiki/AFG320)
 - Fonte de bancada (3x)
+    - Instrutherm [FA3050](https://www.instrutherm.com.br/media/hexaattachment/products/attachments/f/a/fa-3050_vers_pdf.pdf)
 - Ponte LCR (capacímetro / indutímetro / ohmimetro de precisão)
 
 
