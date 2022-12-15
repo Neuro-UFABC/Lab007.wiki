@@ -7,6 +7,7 @@
 - Capacitores poliéster, eletrolíticos, cerâmicos
 - Diodos diversos
 - Ponte retificadora
+- Transistores diversos
 
 ### Circuitos integrados
 - Família lógica TTL 7400
