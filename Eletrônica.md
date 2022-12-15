@@ -21,6 +21,7 @@
 ### Ferramentas
 - Estação solda Weller
 - Osciloscópio digital (2x)
+    - Tektronix [TDS3032](https://download.tek.com/manual/071038201web_6.pdf)
 - Osciloscópio analógico (2x)
     -  Instrutherm [OA230](https://www.instrutherm.com.br/media/hexaattachment/products/attachments/o/a/oa-230_1.pdf)
 - Gerador de funções [Tektronix AFG320](https://w140.com/tekwiki/wiki/AFG320)
