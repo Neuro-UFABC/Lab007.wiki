@@ -22,7 +22,7 @@
 - Estação solda Weller
 - Osciloscópio digital (2x)
 - Osciloscópio analógico (2x)
-- Gerador de funções
+- Gerador de funções [Tektronix AFG320](https://w140.com/tekwiki/wiki/AFG320)
 - Fonte de bancada (3x)
 - Ponte LCR (capacímetro / indutímetro / ohmimetro de precisão)
 
