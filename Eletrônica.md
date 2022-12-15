@@ -15,7 +15,7 @@
 - Amplificadores operacionais (tipo 741/324)
 
 ### Microcontroladores
-- Arduino duemilanove
+- Arduino duemilanove, uno (x2)
 - TI launchpad
 
 ### Ferramentas
