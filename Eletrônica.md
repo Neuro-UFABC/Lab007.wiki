@@ -19,6 +19,12 @@
 - Arduino duemilanove, uno (x2)
 - TI launchpad
 
+### Motores de passo
+- Driver TB6600 (para motores maiores, até 5A)
+- Driver A4988
+- Driver TMC2208
+- Breakout para A4988 e TMC2208 (para facilitar conexões)
+
 ### Ferramentas
 - Estação solda Weller
 - Osciloscópio digital (2x)
@@ -33,3 +39,11 @@
 
 
 # Receitas
+
+## Motores de passo
+Para controlar [motores de passo](https://cdn-learn.adafruit.com/downloads/pdf/all-about-stepper-motors.pdf), precisamos de 
+- Motor de passo - é importante saber quantos fases têm, o que dá pra descobrir pelo numero de fios).
+- Driver: circuito que gera a corrente necessária para alimentar o motor. Nós temos alguns para motores de duas fases bipolares (4 fios).
+- Microcontrolador: em teoria, dá pra controlar o driver diretamente usando botões para dar cada passo (o driver precisa de um pulso em um pino de entrada para avançar um passo). Na vida real, costumamos usar um microcontrolador para gerenciar isso (é mais fácil escrever um loop do que apertar um botão 100 vezes). 
+
+Para o uso dos nossos drivers com um Arduino, veja o exemplo [../blob/master/eletronica/motor-passo/motor_passo/motor-passo.ino]. 
