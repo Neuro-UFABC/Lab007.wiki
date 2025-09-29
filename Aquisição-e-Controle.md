@@ -9,7 +9,7 @@
     - West [6400](https://www.west-cs.com/assets/Manuals/59228-4-N6400-Concise-manual-EN.pdf)
     - West [6100+](https://www.west-cs.com.br/wp-content/uploads/2019/03/Manual-Controladores-West-S%C3%A9rie-P-Plus_rev2016_1.pdf)
 - Fluxômetros de massa (2x)
-- Controlador e Servomotor [WEG SCA-05](https://versatronicsul.com.br/wp-content/uploads/2019/02/WEG-SCA-05.pdf)
+- Controlador e Servomotor [WEG SCA-05](../../blob/master/doc/WEG-SCA-05.pdf)
 - Válvulas solenóide (?)
 - Motores de passo (?)
 - Câmera de alta velocidade [Photron Fastcam X1280 PCI](https://www.manualslib.com/manual/831125/Photron-Fastcam-X-1280pci.html#manual)
